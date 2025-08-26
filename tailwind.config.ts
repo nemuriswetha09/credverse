@@ -20,6 +20,7 @@ export default {
 		extend: {
 			backgroundImage: {
 				'hero-gradient': 'linear-gradient(135deg, hsl(var(--hero-gradient-start)), hsl(var(--hero-gradient-end)))',
+				'fintech-gradient': 'linear-gradient(135deg, hsl(var(--fintech-gradient-start)), hsl(var(--fintech-gradient-end)))',
 				'accent-gradient': 'linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-light)))',
 			},
 			colors: {

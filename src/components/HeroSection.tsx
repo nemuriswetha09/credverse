@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
-import { GraduationCap, BookOpen, Users, Trophy } from 'lucide-react';
-import heroImage from '@/assets/hero-education.jpg';
+import { CreditCard, TrendingUp, Shield, Clock } from 'lucide-react';
+import heroImage from '@/assets/hero-finance.jpg';
 
 const HeroSection = () => {
   const scrollToContact = () => {
@@ -10,43 +10,43 @@ const HeroSection = () => {
     }
   };
 
-  const scrollToAbout = () => {
-    const element = document.querySelector('#about');
+  const scrollToEligibility = () => {
+    const element = document.querySelector('#eligibility');
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center">
+    <section id="home" className="relative min-h-screen flex items-center pt-16">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <img 
           src={heroImage} 
-          alt="Students studying at Graviity Super30" 
+          alt="Credverse - Your trusted loan partner" 
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-hero-gradient/80"></div>
+        <div className="absolute inset-0 bg-fintech-gradient/80"></div>
       </div>
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center text-white">
           <div className="flex justify-center mb-6">
-            <GraduationCap className="h-16 w-16 text-accent" />
+            <CreditCard className="h-16 w-16 text-accent" />
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Graviity <span className="text-accent">Super30</span>
+            Your Dreams, Our <span className="text-accent">Credit</span>
           </h1>
           
           <p className="text-xl md:text-2xl mb-8 text-gray-100 max-w-3xl mx-auto">
-            Excellence in IIT-JEE Mains, Advanced & NEET Coaching
+            Fast, Simple & Reliable Loans with Credverse
           </p>
           
           <p className="text-lg mb-12 text-gray-200 max-w-2xl mx-auto">
-            Transform your dreams into reality with our expert faculty, small batch sizes, 
-            and proven track record of success in competitive exams.
+            Get instant approval on education loans, home loans, personal loans and more. 
+            Lowest interest rates with easy EMI options to make your dreams come true.
           </p>
 
           {/* CTA Buttons */}
@@ -56,47 +56,47 @@ const HeroSection = () => {
               className="bg-accent hover:bg-accent-dark text-accent-foreground font-semibold px-8 py-4 text-lg"
               onClick={scrollToContact}
             >
-              Enroll Now
+              Apply Now
             </Button>
             <Button 
               size="lg" 
               variant="outline" 
               className="border-white text-white hover:bg-white hover:text-primary font-semibold px-8 py-4 text-lg"
-              onClick={scrollToAbout}
+              onClick={scrollToEligibility}
             >
-              Learn More
+              Check Eligibility
             </Button>
           </div>
 
-          {/* Key Stats */}
+          {/* Key Features */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto">
             <div className="text-center">
               <div className="flex justify-center mb-2">
-                <Users className="h-8 w-8 text-accent" />
+                <Clock className="h-8 w-8 text-accent" />
               </div>
-              <div className="text-2xl font-bold">Small</div>
-              <div className="text-sm text-gray-200">Batch Sizes</div>
+              <div className="text-2xl font-bold">Fast</div>
+              <div className="text-sm text-gray-200">Approval</div>
             </div>
             <div className="text-center">
               <div className="flex justify-center mb-2">
-                <BookOpen className="h-8 w-8 text-accent" />
+                <TrendingUp className="h-8 w-8 text-accent" />
               </div>
-              <div className="text-2xl font-bold">Expert</div>
-              <div className="text-sm text-gray-200">Faculty</div>
+              <div className="text-2xl font-bold">Lowest</div>
+              <div className="text-sm text-gray-200">Interest Rates</div>
             </div>
             <div className="text-center">
               <div className="flex justify-center mb-2">
-                <Trophy className="h-8 w-8 text-accent" />
+                <Shield className="h-8 w-8 text-accent" />
               </div>
-              <div className="text-2xl font-bold">Proven</div>
-              <div className="text-sm text-gray-200">Results</div>
+              <div className="text-2xl font-bold">Trusted</div>
+              <div className="text-sm text-gray-200">& Secure</div>
             </div>
             <div className="text-center">
               <div className="flex justify-center mb-2">
-                <GraduationCap className="h-8 w-8 text-accent" />
+                <CreditCard className="h-8 w-8 text-accent" />
               </div>
-              <div className="text-2xl font-bold">Success</div>
-              <div className="text-sm text-gray-200">Track Record</div>
+              <div className="text-2xl font-bold">Easy</div>
+              <div className="text-sm text-gray-200">EMI Options</div>
             </div>
           </div>
         </div>
