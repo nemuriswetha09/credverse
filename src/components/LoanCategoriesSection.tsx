@@ -1,10 +1,10 @@
 import { GraduationCap, Home, User, Briefcase, Car, CreditCard } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import educationLoanImage from '@/assets/education-loan.jpg';
-import homeLoanImage from '@/assets/home-loan.jpg';
-import personalLoanImage from '@/assets/personal-loan.jpg';
-import businessLoanImage from '@/assets/business-loan.jpg';
-import vehicleLoanImage from '@/assets/vehicle-loan.jpg';
+import businessLoanImage from "../assets/business-loan.jpg";
+import homeLoanImage from "../assets/home-loan.jpg";
+import personalLoanImage from "../assets/personal-loan.jpg";
+import educationLoanImage from "../assets/education-loan.jpg";
+import vehicleLoanImage from "../assets/vehicle-loan.jpg";
 
 const LoanCategoriesSection = () => {
   const loanCategories = [

@@ -40,11 +40,11 @@ const HeroSection = () => {
             Your Dreams, Our <span className="text-accent">Credit</span>
           </h1>
           
-          <p className="text-xl md:text-2xl mb-8 text-gray-100 max-w-3xl mx-auto">
+          <p className="text-6xl md:text-2xl mb-8 text-blue-900 max-w-3xl mx-auto">
             Fast, Simple & Reliable Loans with Credverse
           </p>
           
-          <p className="text-lg mb-12 text-gray-200 max-w-2xl mx-auto">
+          <p className="text-lg mb-12 text-gray-900 max-w-2xl mx-auto">
             Get instant approval on education loans, home loans, personal loans and more. 
             Lowest interest rates with easy EMI options to make your dreams come true.
           </p>
@@ -61,7 +61,7 @@ const HeroSection = () => {
             <Button 
               size="lg" 
               variant="outline" 
-              className="border-white text-white hover:bg-white hover:text-primary font-semibold px-8 py-4 text-lg"
+              className="border-white text-blue-950 hover:bg-white hover:text-primary font-semibold px-8 py-4 text-lg"
               onClick={scrollToEligibility}
             >
               Check Eligibility
